@@ -1,0 +1,6 @@
+{
+  "name": "Khushpreet Singh's Birthday",
+  "description": "A birthday celebration webpage for Khushpreet Singh on 17 September",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
